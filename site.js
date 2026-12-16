@@ -1,5 +1,5 @@
 /* ==========================================================================
-   توصيلة القلعة — shared site behaviour
+   القلعة+ — shared site behaviour
    Language switching, scroll reveals, sticky-header state, phone carousel.
    No dependencies: this is served from GitHub Pages and should stay that way.
    ========================================================================== */
@@ -10,12 +10,12 @@
   var KEY = "qalaa-lang";
 
   var TITLES = {
-    index:   { ar: "توصيلة القلعة — مشاوير وتوصيل طرود في عجلون",
-               en: "Tawsilat Al-Qal'a — rides & parcel delivery in Ajloun" },
-    privacy: { ar: "سياسة الخصوصية — توصيلة القلعة",
-               en: "Privacy Policy — Tawsilat Al-Qal'a" },
-    links:   { ar: "روابط توصيلة القلعة",
-               en: "Tawsilat Al-Qal'a — links" }
+    index:   { ar: "القلعة+ — مشاوير وتوصيل طرود في عجلون",
+               en: "Al-Qal'a+ — rides & parcel delivery in Ajloun" },
+    privacy: { ar: "سياسة الخصوصية — القلعة+",
+               en: "Privacy Policy — Al-Qal'a+" },
+    links:   { ar: "روابط القلعة+",
+               en: "Al-Qal'a+ — links" }
   };
 
   /* -- language ---------------------------------------------------------- */

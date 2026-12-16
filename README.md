@@ -1,4 +1,4 @@
-# Tawsilat Al-Qal'a public links
+# Al-Qal'a+ (القلعة+) public links
 
 Public app download, social links and privacy page only.
 
